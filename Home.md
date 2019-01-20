@@ -9,3 +9,6 @@
 Now as long as you don't re-/move the executable, your program will start with each login.
 
 **Important!** To permanantly remove the Auto-Start run `BilderGui.exe nostartup`
+
+## Edit Configuration
+Just run `BilderGui -s` to select a new diretory for your images **or** just **delete the "config.dat" file**.
