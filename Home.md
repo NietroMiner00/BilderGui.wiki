@@ -2,8 +2,7 @@
 1. Download the executable
 2. Run the executable :)
 
-***
-# Auto-Start with Windows
+## Auto-Start with Windows
 1. Run a command-promt and navigate to the executable
 2. Run `BilderGui.exe startup`
 
